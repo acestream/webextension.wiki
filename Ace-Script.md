@@ -1,5 +1,3 @@
-# Ace Script
-
 Ace Script is an open source userscript manager. It provides userscripts support for browsers.
 
 ## Features
